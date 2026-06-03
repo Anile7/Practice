@@ -1,0 +1,9 @@
+﻿  ConsoleApplication33.cpp
+C:\Users\Элина\source\repos\ConsoleApplication33\ConsoleApplication33\ConsoleApplication33.cpp(46,15): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Элина\source\repos\ConsoleApplication33\ConsoleApplication33\ConsoleApplication33.cpp(127,28): warning C4244: аргумент: преобразование "size_t" в "double", возможна потеря данных
+C:\Users\Элина\source\repos\ConsoleApplication33\ConsoleApplication33\ConsoleApplication33.cpp(128,18): warning C4244: аргумент: преобразование "size_t" в "double", возможна потеря данных
+C:\Users\Элина\source\repos\ConsoleApplication33\ConsoleApplication33\ConsoleApplication33.cpp(135,22): warning C4244: аргумент: преобразование "size_t" в "double", возможна потеря данных
+C:\Users\Элина\source\repos\ConsoleApplication33\ConsoleApplication33\ConsoleApplication33.cpp(358,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  ConsoleApplication33.vcxproj -> C:\Users\Элина\source\repos\ConsoleApplication33\x64\Debug\ConsoleApplication33.exe
+  "pwsh.exe" не является внутренней или внешней
+  командой, исполняемой программой или пакетным файлом.
